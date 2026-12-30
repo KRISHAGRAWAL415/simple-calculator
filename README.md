@@ -1,88 +1,97 @@
-# 🧮 Basic Calculator – C & Python
-
-A beginner-friendly calculator project built using **C and Python**. This repository contains two versions of a basic calculator, created to practise programming fundamentals and understand how different languages perform the same task.
+# 🧮 Simple Calculator – Python & C
 
 ## 📌 About the Project
 
-This project implements a simple calculator in two programming languages:
+This is a beginner-level calculator project created using two programming languages: **Python and C**.
 
-- **C Language:** Uses `switch-case` statements to perform calculations.
-- **Python:** Provides a basic calculator implementation using Python.
+The calculator performs basic mathematical operations such as addition, subtraction, multiplication, division, and percentage calculation.
 
-The project is part of my programming practice as I learn C and Python.
+The main purpose of this project is to understand how different programming languages handle decision-making statements.
 
-## ✨ Features
+- **Python:** Uses `if-elif-else` statements.
+- **C Language:** Uses `switch-case` statements.
+
+Both programs perform the same calculator operations using different approaches.
+
+## 🚀 Features
 
 - Addition (+)
 - Subtraction (-)
 - Multiplication (*)
 - Division (/)
 - Percentage (%)
-- User input for numbers and operations
-- Displays the calculation result
+- User input for mathematical operations.
+- Displays the calculated result.
 
 ## 🛠️ Technologies Used
 
-- C Programming
-- Python
+| Language | Concept Used |
+|---|---|
+| Python | If-Elif-Else |
+| C | Switch-Case |
 
 ## 📂 Project Structure
 
 ```text
-Basic-Calculator/
+Simple-Calculator/
 │
+├── basic_calculator.py
 ├── simple_calculater.c
-├── python_calculator.py
 └── README.md
 ```
 
-## 🚀 How to Run
+## 💻 How It Works
 
-### 1. C Calculator
+### 1. Python Calculator
 
-**Step 1:** Compile the C program.
+The Python version uses `if-elif-else` statements to identify the selected mathematical operation and calculate the result.
+
+### 2. C Calculator
+
+The C version uses a `switch-case` statement to perform the selected mathematical operation.
+
+## ▶️ How to Run
+
+### Run Python Program
+
+```bash
+python calculator.py
+```
+
+### Run C Program
+
+Compile the C file:
 
 ```bash
 gcc simple_calculater.c -o calculator
 ```
 
-**Step 2:** Run the program.
+Run the program:
 
 ```bash
 ./calculator
 ```
 
-On Windows:
+**For Windows:**
 
 ```bash
 calculator.exe
 ```
 
-### 2. Python Calculator
+## 🎯 Learning Outcomes
 
-Run the Python file using:
+Through this project, I learned:
 
-```bash
-python python_calculator.py
-```
+- How to take user input in Python and C.
+- How to perform basic mathematical operations.
+- How `if-elif-else` works in Python.
+- How `switch-case` works in C.
+- How the same problem can be solved using different programming languages.
 
-## 💡 What I Learned
+## 👨‍💻 Author
 
-Through this project, I practised:
-
-- Taking user input.
-- Using variables and data types.
-- Performing arithmetic operations.
-- Using conditional statements and `switch-case`.
-- Understanding basic program logic.
-- Implementing similar functionality in C and Python.
-
-## 🎯 Project Goal
-
-The main goal of this project is to strengthen my programming fundamentals and improve my problem-solving skills by implementing the same basic calculator concept in two different programming languages.
+**Krish Agrawal**
 
 ---
 
-**👨‍💻 Author:** Krish Agrawal
 
-*Learning, Practising and Improving – One Project at a Time!*
