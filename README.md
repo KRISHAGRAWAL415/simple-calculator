@@ -1,99 +1,88 @@
-# 🧮 Basic Calculator in C
+# 🧮 Basic Calculator – C & Python
 
-A simple calculator program written in **C language** that performs basic mathematical operations using user input and a `switch` statement.
+A beginner-friendly calculator project built using **C and Python**. This repository contains two versions of a basic calculator, created to practise programming fundamentals and understand how different languages perform the same task.
 
-## 📌 Features
+## 📌 About the Project
 
-This calculator supports the following operations:
+This project implements a simple calculator in two programming languages:
 
-| Operator | Operation | Description |
-|:---:|---|---|
-| `+` | Addition | Adds two numbers |
-| `-` | Subtraction | Subtracts the second number from the first |
-| `*` | Multiplication | Multiplies two numbers |
-| `/` | Division | Divides the first number by the second |
-| `%` | Percentage | Calculates the percentage using `(a × 100) / b` |
+- **C Language:** Uses `switch-case` statements to perform calculations.
+- **Python:** Provides a basic calculator implementation using Python.
 
-## 💻 Technologies Used
+The project is part of my programming practice as I learn C and Python.
 
-- **Programming Language:** C
-- **Header File:** `stdio.h`
-- **Concepts Used:**
-  - Variables
-  - User Input (`scanf`)
-  - Output (`printf`)
-  - Switch-Case
-  - Conditional Statements
-  - Arithmetic Operators
+## ✨ Features
 
-## ⚙️ How It Works
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Percentage (%)
+- User input for numbers and operations
+- Displays the calculation result
 
-1. The program asks the user to enter an operator.
-2. The user enters the first number.
-3. The user enters the second number.
-4. The `switch` statement checks the selected operator.
-5. The calculator performs the required calculation.
-6. Finally, the result is displayed on the screen.
+## 🛠️ Technologies Used
 
-## ▶️ How to Run
+- C Programming
+- Python
 
-**Step 1: Clone the repository**
+## 📂 Project Structure
 
-```bash
-git clone YOUR_REPOSITORY_LINK
+```text
+Basic-Calculator/
+│
+├── simple_calculater.c
+├── python_calculator.py
+└── README.md
 ```
 
-**Step 2: Open the project folder**
+## 🚀 How to Run
 
-```bash
-cd YOUR_PROJECT_FOLDER
-```
+### 1. C Calculator
 
-**Step 3: Compile the C program**
+**Step 1:** Compile the C program.
 
 ```bash
 gcc simple_calculater.c -o calculator
 ```
 
-**Step 4: Run the program**
-
-For Windows:
-
-```bash
-calculator.exe
-```
-
-For Linux/macOS:
+**Step 2:** Run the program.
 
 ```bash
 ./calculator
 ```
 
-## 🖥️ Sample Output
+On Windows:
 
-```text
-enter your operation(+,-,*,/,%) :+
-enter your first number :
-10
-enter your second number :
-20
-
-10.00 + 20.00 = 30.00
+```bash
+calculator.exe
 ```
 
-## 📚 What I Learned
+### 2. Python Calculator
+
+Run the Python file using:
+
+```bash
+python python_calculator.py
+```
+
+## 💡 What I Learned
 
 Through this project, I practised:
 
-- Using `switch-case` statements.
-- Taking input from users.
-- Performing mathematical calculations.
-- Working with floating-point numbers.
-- Displaying formatted output using `printf`.
+- Taking user input.
+- Using variables and data types.
+- Performing arithmetic operations.
+- Using conditional statements and `switch-case`.
+- Understanding basic program logic.
+- Implementing similar functionality in C and Python.
 
-## ⚠️ Note
+## 🎯 Project Goal
 
-- Enter a valid mathematical operator.
-- Avoid entering zero as the second number when performing division or percentage calculations.
+The main goal of this project is to strengthen my programming fundamentals and improve my problem-solving skills by implementing the same basic calculator concept in two different programming languages.
 
-## Created as part of my **C Programming Learning Journey**.
+---
+
+**👨‍💻 Author:** Krish Agrawal
+
+*Learning, Practising and Improving – One Project at a Time!*
